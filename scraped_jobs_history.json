@@ -3067,5 +3067,16 @@
       "location": "Sokoto",
       "category": "Healthcare"
     }
+  },
+  "https://www.impactpool.org/jobs/1250699": {
+    "title": "MEAL Officer at DRC - Danish Refugee Council",
+    "url": "https://www.impactpool.org/jobs/1250699",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T21:31:12.989166",
+    "scraped_data": {
+      "company": "DRC - Danish Refugee Council",
+      "location": "Maiduguri",
+      "category": "Administration"
+    }
   }
 }
