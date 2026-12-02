@@ -3078,5 +3078,16 @@
       "location": "Maiduguri",
       "category": "Administration"
     }
+  },
+  "https://www.impactpool.org/jobs/1250819": {
+    "title": "ICT Intern - ICT Operations & Asset Management at IOM - International Organization for Migration",
+    "url": "https://www.impactpool.org/jobs/1250819",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T06:05:43.099134",
+    "scraped_data": {
+      "company": "IOM - International Organization for Migration",
+      "location": "Lagos",
+      "category": "General"
+    }
   }
 }
