@@ -3089,5 +3089,16 @@
       "location": "Lagos",
       "category": "General"
     }
+  },
+  "https://www.impactpool.org/jobs/1232930": {
+    "title": "Manager, AI Transformation at CHAI - Clinton Health Access Initiative",
+    "url": "https://www.impactpool.org/jobs/1232930",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T10:26:28.286691",
+    "scraped_data": {
+      "company": "CHAI - Clinton Health Access Initiative",
+      "location": "Nigeria",
+      "category": "Healthcare"
+    }
   }
 }
