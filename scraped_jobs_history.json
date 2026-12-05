@@ -3243,5 +3243,16 @@
       "location": "Maiduguri",
       "category": "Technology"
     }
+  },
+  "https://www.impactpool.org/jobs/1251637": {
+    "title": "Supply Chain Officer at DRC - Danish Refugee Council",
+    "url": "https://www.impactpool.org/jobs/1251637",
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T17:01:29.034367",
+    "scraped_data": {
+      "company": "DRC - Danish Refugee Council",
+      "location": "Abuja",
+      "category": "Administration"
+    }
   }
 }
