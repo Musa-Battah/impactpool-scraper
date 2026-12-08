@@ -3265,5 +3265,27 @@
       "location": "Abuja",
       "category": "Healthcare"
     }
+  },
+  "https://www.impactpool.org/jobs/1252071": {
+    "title": "Project Officer (Peace Building) at UNV - United Nations Volunteers",
+    "url": "https://www.impactpool.org/jobs/1252071",
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T20:10:02.547741",
+    "scraped_data": {
+      "company": "UNV - United Nations Volunteers",
+      "location": "Nigeria",
+      "category": "Technology"
+    }
+  },
+  "https://www.impactpool.org/jobs/1252083": {
+    "title": "Expedited SVN - Project Assistant Emergency Response at IOM - International Organization for Migration",
+    "url": "https://www.impactpool.org/jobs/1252083",
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T20:33:27.990527",
+    "scraped_data": {
+      "company": "IOM - International Organization for Migration",
+      "location": "Abuja",
+      "category": "Technology"
+    }
   }
 }
