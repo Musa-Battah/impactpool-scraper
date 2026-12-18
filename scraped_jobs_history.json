@@ -3463,5 +3463,27 @@
       "location": "Maiduguri",
       "category": "Technology"
     }
+  },
+  "https://www.impactpool.org/jobs/1254405": {
+    "title": "SC Medical Doctor at IRC - International Rescue Committee",
+    "url": "https://www.impactpool.org/jobs/1254405",
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T14:53:15.261295",
+    "scraped_data": {
+      "company": "IRC - International Rescue Committee",
+      "location": "Gwoza",
+      "category": "Healthcare"
+    }
+  },
+  "https://www.impactpool.org/jobs/1254406": {
+    "title": "EH Infrastructure Officer at IRC - International Rescue Committee",
+    "url": "https://www.impactpool.org/jobs/1254406",
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T14:55:38.797760",
+    "scraped_data": {
+      "company": "IRC - International Rescue Committee",
+      "location": "Sokoto",
+      "category": "Technology"
+    }
   }
 }
