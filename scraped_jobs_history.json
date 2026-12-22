@@ -3496,5 +3496,60 @@
       "location": "Sokoto",
       "category": "Technology"
     }
+  },
+  "https://www.impactpool.org/jobs/1255124": {
+    "title": "Consultant for Training of Judges-Adjudication MPF Project at IOM - International Organization for Migration",
+    "url": "https://www.impactpool.org/jobs/1255124",
+    "date": "2026-12-22",
+    "timestamp": "2026-12-22T16:16:19.292631",
+    "scraped_data": {
+      "company": "IOM - International Organization for Migration",
+      "location": "Nigeria",
+      "category": "Consultancy"
+    }
+  },
+  "https://www.impactpool.org/jobs/1255128": {
+    "title": "Technical Adviser (Knowledge Management, Insights & Documentation (OHOPRS Secretariat) - Republished at IOM - International Organization for Migration",
+    "url": "https://www.impactpool.org/jobs/1255128",
+    "date": "2026-12-22",
+    "timestamp": "2026-12-22T16:20:14.625311",
+    "scraped_data": {
+      "company": "IOM - International Organization for Migration",
+      "location": "Nigeria",
+      "category": "Technology"
+    }
+  },
+  "https://www.impactpool.org/jobs/1255122": {
+    "title": "Consultant for Training of Investigators -MPF Project at IOM - International Organization for Migration",
+    "url": "https://www.impactpool.org/jobs/1255122",
+    "date": "2026-12-22",
+    "timestamp": "2026-12-22T16:31:26.862758",
+    "scraped_data": {
+      "company": "IOM - International Organization for Migration",
+      "location": "Abuja",
+      "category": "Consultancy"
+    }
+  },
+  "https://www.impactpool.org/jobs/1255123": {
+    "title": "Consultant for Training of Prosecutors -MPF Project at IOM - International Organization for Migration",
+    "url": "https://www.impactpool.org/jobs/1255123",
+    "date": "2026-12-22",
+    "timestamp": "2026-12-22T16:36:12.225326",
+    "scraped_data": {
+      "company": "IOM - International Organization for Migration",
+      "location": "Nigeria",
+      "category": "Consultancy"
+    }
+  },
+  "https://www.impactpool.org/jobs/1255032": {
+    "title": "National Sustainable Business Expert - Nigeria at UNIDO - United Nations Industrial Development Organization",
+    "url": "https://www.impactpool.org/jobs/1255032",
+    "date": "2026-12-22",
+    "timestamp": "2026-12-22T16:46:12.335965",
+    "scraped_data": {
+      "company": "UNIDO - United Nations Industrial Development Organization",
+      "location": "Nigeria",
+      "category": "Technology"
+    }
   }
 }
