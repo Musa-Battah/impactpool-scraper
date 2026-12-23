@@ -3551,5 +3551,38 @@
       "location": "Nigeria",
       "category": "Technology"
     }
+  },
+  "https://www.impactpool.org/jobs/1255289": {
+    "title": "Driver at UNOPS - United Nations Office for Project Services",
+    "url": "https://www.impactpool.org/jobs/1255289",
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23T15:47:39.453737",
+    "scraped_data": {
+      "company": "UNOPS - United Nations Office for Project Services",
+      "location": "Abuja",
+      "category": "Technology"
+    }
+  },
+  "https://www.impactpool.org/jobs/1255351": {
+    "title": "INFORMATION TECHNOLOGY ASSISTANT at IOM - International Organization for Migration",
+    "url": "https://www.impactpool.org/jobs/1255351",
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23T16:05:52.495138",
+    "scraped_data": {
+      "company": "IOM - International Organization for Migration",
+      "location": "Lagos",
+      "category": "Technology"
+    }
+  },
+  "https://www.impactpool.org/jobs/1255177": {
+    "title": "Consultant Field Security Associate - Damasak at IOM - International Organization for Migration",
+    "url": "https://www.impactpool.org/jobs/1255177",
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23T16:29:01.888941",
+    "scraped_data": {
+      "company": "IOM - International Organization for Migration",
+      "location": "Damasak",
+      "category": "Technology"
+    }
   }
 }
